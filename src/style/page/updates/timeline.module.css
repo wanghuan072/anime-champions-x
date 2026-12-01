@@ -1,0 +1,22 @@
+.layout { display:grid; grid-template-columns:minmax(0,1fr) 280px; gap:24px; align-items:start; }
+.timeline,.entries { list-style:none; padding:0; margin:0; }
+.dateGroup + .dateGroup { margin-top:24px; }
+.dateGroup h2 { display:flex; align-items:center; gap:10px; font-size:1.1rem; color:#dec3fb; margin-bottom:12px; }
+.entries { margin-left:13px; padding-left:27px; border-left:1px solid #694985; }
+.entry { position:relative; --entry-accent:#dfa7ff; }
+.entry + .entry { margin-top:14px; }
+.entry[data-kind='research'] { --entry-accent:#a6d9ff; }
+.entry[data-kind='site'] { --entry-accent:#a8e6c2; }
+.marker { position:absolute; top:16px; left:-42px; display:grid; place-items:center; width:29px; height:29px; border-radius:50%; color:var(--entry-accent); border:1px solid currentColor; background:#1b142d; }
+.card { scroll-margin-top:24px; border-radius:12px; padding:clamp(14px,2.4vw,22px); border:1px solid #574170; background:linear-gradient(145deg,#251a36,#161425 70%); }
+.category { color:var(--entry-accent); font-size:.8rem; font-weight:700; }
+.card h3 { margin:6px 0 8px; font-size:1.25rem; }
+.changes { margin:12px 0; padding-left:20px; }
+.changes li + li { margin-top:6px; }
+.links { display:flex; flex-wrap:wrap; gap:7px 14px; padding-top:12px; border-top:1px solid #4a375f; }
+.links a { color:#dec0ff; }
+@media(max-width:1024px) { .layout { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:768px) {
+  .entries { margin-left:10px; padding-left:20px; }
+  .marker { left:-33px; width:24px; height:24px; }
+}

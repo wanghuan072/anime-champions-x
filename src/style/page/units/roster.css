@@ -1,0 +1,102 @@
+/* Champion roster and profile */
+[data-rarity="Cosmic"] { --rarity: #c489ff; }
+[data-rarity="Mythic"] { --rarity: #c4ed8e; }
+[data-rarity="Legendary"] { --rarity: #ffd68a; }
+[data-rarity="Epic"] { --rarity: #f0aaff; }
+[data-rarity="Rare"] { --rarity: #8fd3ff; }
+[data-rarity="Unknown"] { --rarity: #c8bfd5; }
+.elementText[data-element="Fire"] { color:#ffa67d; }
+.elementText[data-element="Nature"] { color:#a6e78f; }
+.elementText[data-element="Water"], .elementText[data-element="Spark"] { color:#88dcff; }
+.elementText[data-element="Light"] { color:#ffe299; }
+.elementText[data-element="Dark"] { color:#cea2ff; }
+
+.rosterGroup {
+  padding: 18px 20px 14px;
+  background: linear-gradient(120deg, #211831, #121323 70%);
+  border-color: color-mix(in srgb, var(--rarity) 31%, #272238);
+}
+.rosterGroup h2 { color: var(--rarity); }
+.rosterGroup .rosterGrid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  column-gap: 22px;
+}
+.rosterGroup .rosterGrid li {
+  min-width: 0;
+  border: 0;
+  border-bottom: 1px solid #41344e;
+}
+.rosterGrid .rosterRow {
+  grid-template-columns: 64px minmax(0,1fr) auto;
+  min-height: 88px;
+  padding: 9px 6px;
+}
+.rosterRow .entityImage, .rosterRow > small {
+  width: 64px;
+  height: 64px;
+  border: 1px solid color-mix(in srgb, var(--rarity) 52%, #272238);
+  border-radius: 9px;
+  background: radial-gradient(ellipse at bottom, color-mix(in srgb,var(--rarity) 23%,#151124),#171324);
+}
+.rosterRow > small { display:grid; place-items:center; text-align:center; font-size:.65rem; }
+.rosterIdentity h3 { color: var(--rarity); font-size: 1rem; }
+.rosterIdentity small, .rosterSource { display:block; overflow-wrap:anywhere; }
+.rosterSource { margin-top: 4px; font-size:.8rem; color:#aca1bc; }
+.rosterGrid .rosterObtain { display:block; text-align:right; white-space:nowrap; }
+.rosterObtain small { display:block; font-weight:400; }
+
+.championDetail .championOverview {
+  grid-template-columns: minmax(110px, 200px) minmax(0,1fr);
+  padding: clamp(18px,3vw,36px);
+  background: radial-gradient(ellipse at top left,color-mix(in srgb,var(--rarity) 21%,#20142f),#151325 65%);
+  border-color: color-mix(in srgb,var(--rarity) 45%,#34284d);
+}
+.championOverview > .entityImage {
+  aspect-ratio: 1;
+  border: 1px solid color-mix(in srgb,var(--rarity) 55%,#21132e);
+  background:#151224;
+}
+.championIdentity h1 { font-size: clamp(28px,4.5vw,54px); margin: 10px 0; }
+.championTags { display:flex; flex-wrap:wrap; gap:7px; }
+.championTags span { padding:4px 9px; border:1px solid #544266; border-radius:6px; font-size:.82rem; }
+.championTags span:first-child { color:var(--rarity); }
+.championMultipliers { margin: 16px 0; padding: 20px; }
+.championMetrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 26px; margin:15px 0; }
+.championMetric { --bar:#fc9a73; }
+.championMetric[data-stat="ability"] { --bar:#ba91ff; }
+.championMetric[data-stat="health"] { --bar:#ff769d; }
+.championMetric[data-stat="speed"] { --bar:#74d5ef; }
+.championMetric > div { display:flex; justify-content:space-between; gap:8px; }
+.championMetric meter { display:block; width:100%; height:8px; margin-top:8px; accent-color:var(--bar); }
+.championMetric meter::-webkit-meter-bar { background:#282138; border:0; border-radius:4px; }
+.championMetric meter::-webkit-meter-optimum-value { background:var(--bar); border-radius:4px; }
+.championSections > .panel { padding:18px; }
+
+@media (max-width: 1024px) {
+  .rosterGroup .rosterGrid { grid-template-columns:1fr; }
+}
+@media (max-width: 768px) {
+  .rosterGroup { padding:12px; }
+  .rosterGrid .rosterRow { grid-template-columns:48px minmax(0,1fr) auto; gap:8px; }
+  .rosterRow .entityImage, .rosterRow > small { width:48px; height:48px; }
+  .rosterGrid .rosterObtain { grid-column:auto; font-size:.73rem; }
+  .championDetail .championOverview { grid-template-columns:72px minmax(0,1fr); gap:12px; }
+  .championMetrics { grid-template-columns:1fr; }
+}
+
+.championRelated { padding: clamp(14px, 2.4vw, 24px); }
+.championRelatedHeading { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:8px 16px; margin-bottom:14px; }
+.championRelatedHeading h2 { margin:0 0 4px; padding:0; border:0; }
+.championRelatedHeading p { margin:0; font-size:.88rem; }
+.championRelatedHeading > a,.championRelatedTeam { color:#dcb7ff; font-size:.88rem; }
+.championRelated ul { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)); gap:10px; list-style:none; margin:0; padding:0; }
+.championRelated li > a { display:flex; flex-direction:column; height:100%; overflow:hidden; border:1px solid #53406f; border-radius:10px; background:#191629; }
+.championRelated li > a:hover,.championRelated li > a:focus-visible { border-color:var(--rarity); background:#29203b; }
+.championRelatedPortrait { display:grid; place-items:center; height:96px; background:radial-gradient(ellipse at bottom,color-mix(in srgb,var(--rarity) 26%,#211a34),#171325 77%); }
+.championRelatedPortrait .entityImage { width:86px; height:86px; margin:0; }
+.championRelatedInfo { padding:9px 10px 11px; }
+.championRelatedInfo strong,.championRelatedInfo small { display:block; overflow-wrap:anywhere; }
+.championRelatedInfo strong { font-size:.9rem; color:var(--rarity); }
+.championRelatedInfo small { margin-top:3px; }
+.championRelatedTeam { display:inline-block; margin-top:12px; }

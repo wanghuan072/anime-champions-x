@@ -1,0 +1,143 @@
+{
+  "worlds": [
+    "Worlds",
+    [
+      [
+        "Follow the Scout to Secret Hideout",
+        "Speak to the Scout after rescuing her, fill your champion slots and follow the Alien General objective into Secret Hideout."
+      ],
+      [
+        "Find the Pirate Town map pieces",
+        "Pick up the Treasure Hunter quest before searching for the three map pieces. Return to the quest giver once you have all three."
+      ],
+      [
+        "Recover the Old Pact scroll",
+        "Track the Old Pact objective and look for the blue-roofed building with an exterior staircase."
+      ],
+      [
+        "Collect the Curse City Binding Seals",
+        "Talk to the Sorcerer before collecting the seals so you can follow the active objective."
+      ]
+    ]
+  ],
+  "traits": [
+    "Traits",
+    [
+      [
+        "Rolling traits",
+        "Traits are confirmed by the developer. Community guidance places the Trait Machine in Pirate Town and identifies Trait Tokens as the reroll resource."
+      ],
+      [
+        "Choosing a trait",
+        "Check the in-game eligibility table for your champion. A trait ranking needs class, element and ability context; a single universal order would be misleading."
+      ],
+      [
+        "Secret traits and auto-reroll",
+        "The November 28 coverage names Champion and Lightspeed as new Secret traits and describes an auto-reroll upgrade. Exact effects and odds remain unverified."
+      ]
+    ]
+  ],
+  "bosses": [
+    "Bosses",
+    [
+      [
+        "World encounters",
+        "World bosses are confirmed by the developer. Community guides name Alien General and Marine Captain encounters."
+      ],
+      [
+        "Preparing for combat",
+        "Use the same level and investment when comparing your team. Record fight length and survivability, not just displayed DPS."
+      ]
+    ]
+  ],
+  "raids": [
+    "Raids",
+    [
+      [
+        "Raid mode",
+        "The official description confirms raids. Community footage reports a Curse King raid encounter."
+      ],
+      [
+        "Planning your squad",
+        "Inspect encounter modifiers before committing. Raid rewards, costs and spawn schedules have not been independently verified."
+      ]
+    ]
+  ],
+  "items": [
+    "Items",
+    [
+      [
+        "Trait Tokens",
+        "Community progression guides describe these as the resource used to reroll traits."
+      ],
+      [
+        "XP fruit",
+        "Community guides describe dismantling unwanted champions into fruit and feeding it through the Champions menu."
+      ],
+      [
+        "Vouchers",
+        "Published reports describe vouchers as exchangeable for game passes. Check current in-game offers before spending."
+      ]
+    ]
+  ],
+  "summoning": [
+    "Summoning",
+    [
+      [
+        "Champion rarities",
+        "The developer lists summonable champions from Rare through Secret."
+      ],
+      [
+        "Banner planning",
+        "Read the live banner odds, summon cost and pity counters. Community footage reports separate rarity guarantees, but current rules may differ."
+      ],
+      [
+        "Probability",
+        "Use the summon calculator with current values. Independent-trial odds do not model a changing pity counter."
+      ],
+      [
+        "November 28 pricing report",
+        "The mini-update coverage reported 50 Gems per summon and larger pull sizes through the Raid Merchant. Check the displayed banner price before buying."
+      ]
+    ]
+  ],
+  "evolution": [
+    "Evolution & Ascension",
+    [
+      [
+        "Progression systems",
+        "Leveling, ascension and evolution are confirmed by the official description."
+      ],
+      [
+        "Materials and duplicates",
+        "Community guides place Evolution on Blue Planet and Ascension in Land of Ninjas. Check the current machine recipe before consuming materials or copies."
+      ],
+      [
+        "Shiny Transfer",
+        "The mini-update report describes moving shiny status to another copy of the same champion through the Shiny Machine. Check the machine for current prerequisites and cost."
+      ]
+    ]
+  ],
+  "gamepasses": [
+    "Gamepasses",
+    [
+      [
+        "Check the correct store",
+        "Use the Store attached to Place 78266264678775. Passes from unrelated early-access listings do not apply."
+      ],
+      [
+        "Voucher exchanges",
+        "Community reports describe voucher exchanges for some passes. Prices and eligibility can change; the in-game offer is authoritative."
+      ]
+    ]
+  ],
+  "elements-and-classes": [
+    "Elements and Classes",
+    [
+      [
+        "Version 50 combat reference",
+        "Compare class stat scaling and check which elements are strong against an enemy. Data reflects the November 28 Game.Guide snapshot."
+      ]
+    ]
+  ]
+}

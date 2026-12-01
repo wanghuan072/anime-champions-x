@@ -1,0 +1,14 @@
+{
+  "version": 50,
+  "date": "2026-11-28",
+  "source": "https://www.game.guide/anime-champions-x/elements-and-classes",
+  "advantageMultiplier": 2,
+  "advantages": {"Water":"Fire","Fire":"Nature","Nature":"Spark","Spark":"Water","Light":"Dark","Dark":"Light","Normal":null},
+  "classes": {
+    "Vanguard": {"attack":0.64,"ability":0.64,"health":2.213,"speed":0.9},
+    "Slayer": {"attack":1.15,"ability":0.767,"health":1,"speed":1.1},
+    "Marksman": {"attack":1.249,"ability":0.999,"health":0.813,"speed":1},
+    "Mage": {"attack":1.117,"ability":2.235,"health":0.763,"speed":1},
+    "Support": {"attack":0.575,"ability":0.884,"health":0.786,"speed":1}
+  }
+}

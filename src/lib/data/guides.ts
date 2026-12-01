@@ -1,0 +1,1 @@
+import entries from "@/data/guides/articles.json"; export const guides = entries;

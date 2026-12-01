@@ -1,0 +1,14 @@
+from pathlib import Path
+p=Path('src/page/home/HomePage.tsx');s=p.read_text(encoding='utf-8');s="import {Gamepad2,Users,ThumbsUp,CalendarDays,Flame,Ticket,BookOpen,Trophy,Compass,Calculator,Gift,Crown,Newspaper} from 'lucide-react';import {units} from '@/lib/data/units';"+s
+s=s.replace("const icons=['♧','♙','♛','▤','◈','▦'];","const icons=[Ticket,Users,Trophy,BookOpen,Compass,Calculator];")
+s=s.replace('<span className="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</span>','').replace('Your Ultimate ACX Wiki, Codes, Tier Lists & Guides','The Ultimate ACX Wiki, Codes, Tier Lists & Guides').replace('Your companion for Anime Champions X on Roblox.<br/>Discover codes, explore the game, and plan your next champion.','Your complete guide to Anime Champions X on Roblox.<br/>Find codes, unit research, tier lists, game guides, and useful tools.')
+s=s.replace('◈ Play on Roblox ↗','<span className="robloxMark"/> Play on Roblox <span>→</span>').replace('View Latest Codes →','View Codes <span>→</span>')
+s=s.replace("[['♧',stats?", "[[Gamepad2,stats?").replace("['♙',stats?","[Users,stats?").replace("['♡','Unavailable'","[ThumbsUp,'Unavailable'").replace("['▦','Nov 26, 2026'","[CalendarDays,'Nov 26, 2026'").replace("['♨','Unknown'","[Flame,'Unknown'")
+s=s.replace(".map(x=><div key={x[2]}><i>{x[0]}</i><div><strong>{x[1]}</strong><small>{x[2]}</small></div></div>)", ".map(([Icon,value,label])=><div key={String(label)}><i>{typeof Icon!=='string'&&<Icon size={36}/>}</i><div><strong>{String(value)}</strong><small>{String(label)}</small></div></div>)")
+s=s.replace('<span>{icons[i]}</span>','<span>{(() => {const Icon=icons[i];return <Icon size={32}/>})()}</span>').replace('<b>Explore →</b>','')
+s=s.replace('♧ Latest Codes','<Gift size={24}/> Latest Codes').replace('♛ Champion Intel','<Crown size={24}/> Featured Units').replace('▤ Field Notes','<Newspaper size={24}/> Latest Guides')
+a=s.index('<div className="featureArt">');b=s.index('</article>',a)
+s=s[:a]+'''<div className="featuredUnits">{['flame-pirate','untouchable-sorcerer','water-hashira','sand-ninja'].map((slug,i)=>{const u=units.find(x=>x.slug===slug)!;return <a href={'/units/'+slug} className={'portraitCard portrait'+i} key={slug}><div className="portraitArt" aria-hidden="true"/><h3>{u.name}</h3><span>{u.rarity}</span></a>})}</div><p className="artNote">Illustrative artwork · community-reported unit records</p>'''+s[b:]
+s=s.replace('<span>0{i+1}</span>','<span className={"noteThumb thumb"+i} aria-hidden="true"/>')
+s=s.replace('<span className="gem">◈</span>','<span className="gem">◈</span><Calculator className="bannerIcon" size={44}/>').replace('Make every gem count. Explore odds, costs and your next summon goal.','Calculate your summon odds, cost and resource budget with current in-game values.')
+p.write_text(s,encoding='utf-8')

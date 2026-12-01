@@ -1,0 +1,18 @@
+.stats:global(.stats) { grid-template-columns:repeat(auto-fit,minmax(155px,1fr)); }
+.codes { display:grid; gap:6px; list-style:none; padding:0; margin:0; }
+.codes li { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:8px; }
+.codes li p { margin:0; font-size:.78rem; }
+.codes li small { font-size:.71rem; }
+.codes li button { padding:5px 8px; font-size:.76rem; flex-shrink:0; }
+.championRole { display:block; padding:5px 2px 0; font-size:.75rem; }
+.updateIcon { display:grid; place-items:center; width:42px; height:34px; flex:0 0 42px; background:#29203e; border-radius:8px; color:#dbaaff; }
+.inlineLinks,.sectionHeading { display:flex; flex-wrap:wrap; gap:7px 15px; align-items:center; }
+.inlineLinks a,.sectionHeading a { color:#e3baff; }
+.inlineLinks a:hover,.sectionHeading a:hover { text-decoration:underline; }
+.sectionHeading { justify-content:space-between; }
+.sectionHeading h2 { margin:0; }
+:global(.core) .sectionHeading { flex-wrap:nowrap; border-bottom:1px solid #5e388c; padding-bottom:10px; margin-bottom:10px; }
+:global(.core) .sectionHeading h2 { border:0; padding:0; }
+:global(.core) .sectionHeading a { flex-shrink:0; font-size:.75rem; }
+.guideImage { display:block; width:100%; height:auto; aspect-ratio:3.4; object-fit:cover; border-radius:8px; margin-bottom:10px; }
+@media(max-width:768px) { .stats:global(.stats) { grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); } }

@@ -1,0 +1,1 @@
+export async function gameStats(){try{const r=await fetch('https://games.roblox.com/v1/games?universeIds=10778033190',{next:{revalidate:300},signal:AbortSignal.timeout(5000)});if(!r.ok)return null;return (await r.json()).data[0] as {playing:number;visits:number};}catch{return null;}}

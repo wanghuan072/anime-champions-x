@@ -1,0 +1,1 @@
+export default function Missing(){return <section className="inner"><div className="container"><h1>404 — Lost in another world</h1><p>This page does not exist.</p><a className="button" href="/">Return home →</a></div></section>}

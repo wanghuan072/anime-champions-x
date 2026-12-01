@@ -1,0 +1,347 @@
+[
+  {
+    "slug": "beginner-guide",
+    "title": "Anime Champions X Beginner Guide",
+    "description": "Progress from Blue Planet to Curse City, find Pirate Town map pieces and Binding Seals, and learn when to upgrade, ascend or evolve your squad.",
+    "sections": [
+      {
+        "id": "first-squad",
+        "heading": "Finish the tutorial and equip a full squad",
+        "paragraphs": [
+          "Rescue the Scout, speak to her again to accept the summoning objective, and fill the slots you already have before buying more. Equip your summons in Champions and use the quest tracker to identify which aliens the Scout wants defeated. Return to hand in the objective before moving on.",
+          "Check Codes after the tutorial and review your Gem balance. If you played the countdown event, the launch announcement said pending rewards would arrive after the tutorial. In Champion City, check daireb’s questline and the Store’s Voucher option for Auto Attack. Auto Abilities is a separate upgrade at the Gold Merchant."
+        ]
+      },
+      {
+        "id": "blue-planet",
+        "heading": "Blue Planet: Reach the first world boss",
+        "paragraphs": [
+          "Follow the NPC objectives after the Scout. When the wreck objective appears, interact with the machine and return to the quest giver. Story progression introduces Evolution, and a Blue Planet quest can supply the Ki Shard for Ki Warrior.",
+          "Follow the Alien General objective into Secret Hideout. After clearing the world boss, check Travel for Pirate Town. If the team is getting knocked out, pull out of range, let it recover and try the same encounter with a frontline champion or healer."
+        ],
+        "visual": {
+          "scene": 0,
+          "caption": "Promotional view of the central plaza. Use the active quest marker for the Scout and Secret Hideout objectives."
+        }
+      },
+      {
+        "id": "pirate-town-map-pieces",
+        "heading": "Pirate Town: Find all three map pieces",
+        "paragraphs": [
+          "Accept the Treasure Hunter’s map objective first. Start near spawn and check the palm planter beside the Prisoner Post. Next, look at the outside corner of the timber house by the Trait Machine, where the grass meets the street.",
+          "For the last piece, climb the low red roof next to the fountain and check its edge. Use the pickup prompt and confirm the tracker reaches 3/3 before returning to the Treasure Hunter. Continue the main quest to the Marine Captain encounter."
+        ],
+        "visual": {
+          "scene": 1,
+          "caption": "Pirate Town promotional scene. The route below uses the Prisoner Post, Trait Machine and fountain as landmarks."
+        }
+      },
+      {
+        "id": "land-of-ninjas",
+        "heading": "Land of Ninjas: Find Old Pact and check ascension",
+        "paragraphs": [
+          "Pin the scroll objective. From the quest area, head toward the upper-right part of the village and check beside the blue-roofed house with exterior stairs. Pick up Old Pact when its interaction label appears.",
+          "Check the Ascension Machine before dismantling duplicate champions. Save duplicates for a unit you plan to keep, and compare the star upgrade with the separate evolution recipe before spending materials."
+        ],
+        "visual": {
+          "scene": 2,
+          "caption": "Village promotional scene. The Old Pact quest marker helps identify the correct staircase."
+        }
+      },
+      {
+        "id": "curse-city-binding-seals",
+        "heading": "Curse City: Collect the Binding Seals",
+        "paragraphs": [
+          "Finish the opening objectives, then speak to the Sorcerer and pin the seal quest. If a pickup will not interact, clear its nearby guards and check that the quest is active.",
+          "Check four routes in the documented launch walkthrough: the curved path after two right turns at the first barrier from spawn, two right turns from the Sorcerer, the road directly left of the Sorcerer, and the bench by the lanterns after two left turns. Follow your live tracker if its count differs from the walkthrough."
+        ],
+        "visual": {
+          "scene": 3,
+          "caption": "Purple portal promotional scene. Check the Sorcerer’s quest tracker for the actual seal count."
+        }
+      },
+      {
+        "id": "champion-progression",
+        "heading": "Build a squad that can finish fights",
+        "paragraphs": [
+          "Use a Vanguard when enemies are reaching your damage dealers, and try a Support if the frontline cannot survive a full encounter. Check the enemy’s element before replacing your strongest unit: a Spark champion has an advantage against Water, while Nature has an advantage against Spark.",
+          "Improve the champions you field before investing in every new pull. Use Feed for levels, consider traits for the role you need, then check duplicate and material requirements for ascension or evolution. Compare upgrades on the same encounter with the same enemy element."
+        ]
+      },
+      {
+        "id": "upgrade-order",
+        "heading": "Choose the next upgrade",
+        "paragraphs": [
+          "Use the problem you saw in the last fight to decide what to upgrade. Start with one change so you can see whether it actually helps."
+        ],
+        "table": {
+          "headers": [
+            "What happens",
+            "Try first",
+            "Check after the change"
+          ],
+          "rows": [
+            [
+              "Frontline gets knocked out early",
+              "Add a Vanguard or Support",
+              "Does your damage dealer stay active longer?"
+            ],
+            [
+              "Party survives but the fight takes too long",
+              "Check elemental advantage and skill uptime",
+              "Does the same encounter end faster?"
+            ],
+            [
+              "You have copies and evolution materials",
+              "Compare the Ascension and Evolution previews",
+              "Which upgrade benefits your current lineup now?"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "stuck",
+        "heading": "What to check when a quest stalls",
+        "paragraphs": [
+          "If a pickup has no interaction prompt, make sure the correct objective is pinned and defeat nearby guards. If Travel still shows a locked world, go back to the quest giver and check for an unclaimed step or boss hand-in.",
+          "If Auto Attack is enabled but skills still require input, check Auto Abilities separately. When a squad clears slowly, compare the same encounter before and after changing roles instead of rerolling all of your traits at once."
+        ]
+      }
+    ],
+    "links": [
+      [
+        "Champion roster",
+        "/champions"
+      ],
+      [
+        "Evolution recipes",
+        "/wiki/evolution"
+      ],
+      [
+        "Plan a squad",
+        "/tools/team-builder"
+      ],
+      [
+        "Farm Gems",
+        "/guides/gem-farming"
+      ],
+      [
+        "Check codes",
+        "/codes"
+      ]
+    ],
+    "sources": [
+      [
+        "BloxWaypoint progression walkthrough",
+        "https://bloxwaypoint.com/anime-champions-x/"
+      ],
+      [
+        "Land of Ninjas quest reference",
+        "https://anime-champions-x-wiki.wiki/land-of-ninjas-quests/"
+      ],
+      [
+        "Roblox game page",
+        "https://www.roblox.com/games/78266264678775/Anime-Champions-X"
+      ]
+    ],
+    "category": "World progression",
+    "cover": 0,
+    "highlights": [
+      "First squad",
+      "Four world routes",
+      "Champion upgrades"
+    ],
+    "checklist": [
+      "Finish the Scout’s tutorial and fill your available squad slots.",
+      "Pin the main objective in each world before looking for pickups.",
+      "Check the enemy element, then upgrade the champions you actually field."
+    ]
+  },
+  {
+    "slug": "gem-farming",
+    "title": "Anime Champions X Gem Farming Guide",
+    "description": "Learn how to get Gems from quests, milestones, shiny enemies and raids, compare repeatable routes, and budget for banners and summon pity.",
+    "sections": [
+      {
+        "id": "starter-gems",
+        "heading": "Collect one-time Gems before grinding",
+        "paragraphs": [
+          "Check the current codes page after the tutorial, then look through Quests and Milestones for rewards you can claim immediately. In Pirate Town, the Treasure Hunter route gives you objectives to complete while progressing the story. Check the reward shown in your build before counting it in your budget.",
+          "Keep starter payouts separate from regular income. A route that appears strong because it includes a first-clear reward may be slower once you repeat it."
+        ],
+        "items": [
+          "Gems",
+          "Voucher"
+        ]
+      },
+      {
+        "id": "repeatable-routes",
+        "heading": "Compare repeatable Gem sources",
+        "paragraphs": [
+          "Start with daily quests you can complete along your route. In the overworld, try enemies your squad can defeat consistently and take nearby shiny encounters when the extra time is worth it. For raids, count Gems actually collected from the reward chest and include lobby time or failed attempts.",
+          "The November 28 patch coverage reported overworld Gem drops, followed by reduced drops in later worlds. Use a fresh measurement before assuming a later zone or temporary event bonus is better than a route you already clear quickly."
+        ],
+        "visual": {
+          "scene": 1,
+          "caption": "Promotional town scene. Include travel time when comparing an overworld route with a raid."
+        },
+        "table": {
+          "headers": [
+            "Route",
+            "Count in your test",
+            "What can slow it down"
+          ],
+          "rows": [
+            [
+              "Overworld",
+              "Gems from a full enemy loop",
+              "Travel, respawn waits, recovery"
+            ],
+            [
+              "Daily quests",
+              "Rewards from objectives completed during the run",
+              "Detours and hand-ins"
+            ],
+            [
+              "Raids",
+              "Gems collected from reward chests",
+              "Lobby time and failed runs"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "gems-per-hour",
+        "heading": "Measure Gems per hour with the whole run",
+        "paragraphs": [
+          "Record the starting balance and elapsed time, then run the same route several times. Include travel, queueing and recovery time. Subtract unrelated rewards from the Gems earned and credit failed runs with the Gems actually collected.",
+          "Divide total repeatable Gems by total minutes and multiply by 60. For example, 600 Gems in 12 minutes is 3,000 Gems per hour before spending. Use the same measurement method for the next route so the comparison is fair.",
+          "The numbers in the table are worked examples. The raid pays more per run, but the overworld loop earns more per hour under these inputs."
+        ],
+        "table": {
+          "headers": [
+            "Example route",
+            "Gems",
+            "Minutes",
+            "Gems per hour"
+          ],
+          "rows": [
+            [
+              "Overworld loop",
+              "600",
+              "12",
+              "3,000"
+            ],
+            [
+              "Raid with queue time",
+              "900",
+              "24",
+              "2,250"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "summon-pity",
+        "heading": "Turn a Gem budget into pulls",
+        "paragraphs": [
+          "Divide available Gems by the cost shown on your current banner and round down. A budget of 5,000 Gems at an example price of 50 Gems per pull buys 100 pulls. Read the live price and pack options before using that example for your own account.",
+          "The version 50 banner reference lists pity at 60 Legendary, 400 Mythic and 10,000 Cosmic pulls. These are rarity thresholds. If several champions share the rarity, hitting pity does not guarantee the one you picked. Check your current counter and the champion’s banner before spending."
+        ],
+        "items": [
+          "Gems",
+          "Luck Booster",
+          "Super Luck Booster"
+        ],
+        "table": {
+          "headers": [
+            "Budget at 50 Gems per pull",
+            "Pulls",
+            "Use"
+          ],
+          "rows": [
+            [
+              "3,000 Gems",
+              "60",
+              "Compare with the Legendary threshold"
+            ],
+            [
+              "20,000 Gems",
+              "400",
+              "Compare with the Mythic threshold"
+            ],
+            [
+              "500,000 Gems",
+              "10,000",
+              "Compare with the Cosmic threshold"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "choose-a-banner",
+        "heading": "Choose the banner before you spend",
+        "paragraphs": [
+          "Look up your target in the roster and confirm the relevant world pool. Flame Pirate is listed on Fire Devil’s banner; Untouchable Sorcerer appears on Solo Hunter’s. Some champions are obtained by evolution, so check their recipes before committing Gems.",
+          "Use the summon calculator to compare base odds and your budget, then review pity separately. If your team is failing runs, a cheaper upgrade that improves clears may earn back time faster than saving for a rare drop."
+        ]
+      },
+      {
+        "id": "spending-checklist",
+        "heading": "Before you spend your Gems",
+        "paragraphs": [
+          "Confirm the banner actually contains your target and check whether the champion instead comes from evolution. Use the current counter and the displayed price to budget the remaining pulls.",
+          "Set a stopping point before you start. If you pull a champion that fills the role you need, test the team before using the rest of the budget. Keep any expected event rewards out of the budget until they land."
+        ]
+      }
+    ],
+    "links": [
+      [
+        "Current codes",
+        "/codes"
+      ],
+      [
+        "Compare farming rates",
+        "#farming-calculator"
+      ],
+      [
+        "Summon calculator",
+        "/tools/summon-calculator"
+      ],
+      [
+        "Banners and pity",
+        "/wiki/summoning"
+      ],
+      [
+        "Beginner route",
+        "/guides/beginner-guide"
+      ]
+    ],
+    "sources": [
+      [
+        "BloxWaypoint Gem farming overview",
+        "https://bloxwaypoint.com/anime-champions-x/"
+      ],
+      [
+        "November 28 patch coverage",
+        "https://animechampionsx.com/updates/"
+      ],
+      [
+        "Game.Guide version 50 banner reference",
+        "https://www.game.guide/anime-champions-x/banners"
+      ]
+    ],
+    "category": "Resources & summoning",
+    "cover": 3,
+    "highlights": [
+      "Repeatable Gem routes",
+      "Gems-per-hour example",
+      "Banner budgets"
+    ],
+    "checklist": [
+      "Claim available codes, quest rewards and milestones.",
+      "Time repeatable routes from start to finish, including failed runs.",
+      "Check your target champion, banner price and current pity counter before pulling."
+    ]
+  }
+]

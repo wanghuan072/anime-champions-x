@@ -1,0 +1,322 @@
+{
+  "banners": {
+    "First King": [
+      "First King",
+      "Symbol of Peace",
+      "Bounty Hunter",
+      "Demon Fighter",
+      "Berserker",
+      "Medical Ninja",
+      "Soulbreaker",
+      "Young Assassin",
+      "Fire Mage",
+      "Ki Warrior",
+      "Priestess",
+      "Elf Archer",
+      "Street Brawler",
+      "Swordsman"
+    ],
+    "Fire Devil": [
+      "Fire Devil",
+      "Water Hashira",
+      "Flame Pirate",
+      "Bounty Hunter",
+      "Young Assassin",
+      "Ice Princess",
+      "Gum Gum Pirate",
+      "Cursed Vessel",
+      "Fire Mage",
+      "Ki Warrior",
+      "Priestess",
+      "Elf Archer",
+      "Street Brawler",
+      "Swordsman"
+    ],
+    "Wood Sage": [
+      "Wood Sage",
+      "Traitor Ninja",
+      "Sage Ninja",
+      "Sand Ninja",
+      "Berserker",
+      "Ice Princess",
+      "Sniper",
+      "Medical Ninja",
+      "Fire Mage",
+      "Ki Warrior",
+      "Priestess",
+      "Elf Archer",
+      "Street Brawler",
+      "Swordsman"
+    ],
+    "Solo Hunter": [
+      "Solo Hunter",
+      "Water Goddess",
+      "Untouchable Sorcerer",
+      "Traitor Ninja",
+      "Soulbreaker",
+      "Cursed Vessel",
+      "Medical Ninja",
+      "Berserker",
+      "Fire Mage",
+      "Ki Warrior",
+      "Priestess",
+      "Elf Archer",
+      "Street Brawler",
+      "Swordsman"
+    ]
+  },
+  "odds": {
+    "Rare": 23.5,
+    "Epic": 8.4,
+    "Legendary": 1.01,
+    "Mythic": 0.084,
+    "Cosmic": 0.005
+  },
+  "pity": {
+    "Legendary": 60,
+    "Mythic": 400,
+    "Cosmic": 10000
+  },
+  "weights": {
+    "Rare": 70,
+    "Epic": 25,
+    "Legendary": 4,
+    "Mythic": 1,
+    "Cosmic": 0.1
+  },
+  "traits": [
+    {
+      "name": "Accurate I",
+      "rarity": "Rare",
+      "effect": "+7% critical chance",
+      "requirement": ""
+    },
+    {
+      "name": "Agile I",
+      "rarity": "Rare",
+      "effect": "Movement speed +15%; dodge chance +5%. Dodging grants Energised for 1.5 seconds, at most once per six seconds.",
+      "requirement": ""
+    },
+    {
+      "name": "Genius I",
+      "rarity": "Rare",
+      "effect": "+50% kill XP",
+      "requirement": ""
+    },
+    {
+      "name": "Rich I",
+      "rarity": "Rare",
+      "effect": "+5% kill Gold",
+      "requirement": ""
+    },
+    {
+      "name": "Sorcerer I",
+      "rarity": "Rare",
+      "effect": "Ability power and ability speed +10% each.",
+      "requirement": ""
+    },
+    {
+      "name": "Strong I",
+      "rarity": "Rare",
+      "effect": "+10% power",
+      "requirement": ""
+    },
+    {
+      "name": "Tough I",
+      "rarity": "Rare",
+      "effect": "Maximum HP +10%; incoming debuff duration −15%.",
+      "requirement": ""
+    },
+    {
+      "name": "Accurate II",
+      "rarity": "Epic",
+      "effect": "+12% critical chance",
+      "requirement": ""
+    },
+    {
+      "name": "Agile II",
+      "rarity": "Epic",
+      "effect": "Movement speed +25%; dodge chance +10%. Dodging grants Energised for two seconds, at most once per six seconds.",
+      "requirement": ""
+    },
+    {
+      "name": "Genius II",
+      "rarity": "Epic",
+      "effect": "+150% kill XP",
+      "requirement": ""
+    },
+    {
+      "name": "Rich II",
+      "rarity": "Epic",
+      "effect": "+10% kill Gold",
+      "requirement": ""
+    },
+    {
+      "name": "Sorcerer II",
+      "rarity": "Epic",
+      "effect": "Ability power +20%; ability speed +18%.",
+      "requirement": ""
+    },
+    {
+      "name": "Strong II",
+      "rarity": "Epic",
+      "effect": "+20% power",
+      "requirement": ""
+    },
+    {
+      "name": "Tough II",
+      "rarity": "Epic",
+      "effect": "Maximum HP +20%; incoming debuff duration −25%.",
+      "requirement": ""
+    },
+    {
+      "name": "Accurate III",
+      "rarity": "Legendary",
+      "effect": "+20% critical chance",
+      "requirement": ""
+    },
+    {
+      "name": "Agile III",
+      "rarity": "Legendary",
+      "effect": "Movement speed +40%; dodge chance +20%. Dodging grants Energised for three seconds, at most once per six seconds.",
+      "requirement": ""
+    },
+    {
+      "name": "Genius III",
+      "rarity": "Legendary",
+      "effect": "+300% kill XP",
+      "requirement": ""
+    },
+    {
+      "name": "Rich III",
+      "rarity": "Legendary",
+      "effect": "+15% kill Gold",
+      "requirement": ""
+    },
+    {
+      "name": "Sorcerer III",
+      "rarity": "Legendary",
+      "effect": "Ability power +35%; ability speed +30%.",
+      "requirement": ""
+    },
+    {
+      "name": "Strong III",
+      "rarity": "Legendary",
+      "effect": "+30% power",
+      "requirement": ""
+    },
+    {
+      "name": "Tough III",
+      "rarity": "Legendary",
+      "effect": "Maximum HP +40%; incoming debuff duration −35%.",
+      "requirement": ""
+    },
+    {
+      "name": "Barbed",
+      "rarity": "Legendary",
+      "effect": "Power +15%. Basic hits have a 25% chance to inflict Bleed.",
+      "requirement": ""
+    },
+    {
+      "name": "Concussive",
+      "rarity": "Legendary",
+      "effect": "Power +15%. Offensive abilities stun for 1.5 seconds.",
+      "requirement": ""
+    },
+    {
+      "name": "Executioner",
+      "rarity": "Legendary",
+      "effect": "Power +15%; damage to stunned or slowed enemies +30%.",
+      "requirement": ""
+    },
+    {
+      "name": "Searing",
+      "rarity": "Legendary",
+      "effect": "Power +15%. Abilities apply Burn for half of ability power over six seconds.",
+      "requirement": ""
+    },
+    {
+      "name": "Supporter",
+      "rarity": "Legendary",
+      "effect": "Power +15%. Healing cleanses a debuff, prioritizing Curse. A full heal also grants a four-second shield, with an eight-second cooldown per ally.",
+      "requirement": "Support"
+    },
+    {
+      "name": "Tactical",
+      "rarity": "Legendary",
+      "effect": "Power +15%; damage to bosses +50%.",
+      "requirement": ""
+    },
+    {
+      "name": "Taunt",
+      "rarity": "Legendary",
+      "effect": "Maximum HP +30%; incoming debuff duration −50%. Draws enemy targeting.",
+      "requirement": "Melee"
+    },
+    {
+      "name": "Boxer",
+      "rarity": "Mythic",
+      "effect": "Basic attack power +100%; attack speed +30%; ability power −30%.",
+      "requirement": ""
+    },
+    {
+      "name": "Commander",
+      "rarity": "Mythic",
+      "effect": "Team damage +30%. Multiple Commanders do not stack.",
+      "requirement": ""
+    },
+    {
+      "name": "Crimson Demon",
+      "rarity": "Mythic",
+      "effect": "Ability power +400%; ability speed −66.7%.",
+      "requirement": "Mage"
+    },
+    {
+      "name": "Deadeye",
+      "rarity": "Mythic",
+      "effect": "Power +40%; critical damage +200%. Crits deal 5× instead of 3×.",
+      "requirement": ""
+    },
+    {
+      "name": "Draconic",
+      "rarity": "Mythic",
+      "effect": "Power +40%; damage over time +100%; status duration +50%.",
+      "requirement": ""
+    },
+    {
+      "name": "Giant",
+      "rarity": "Mythic",
+      "effect": "Maximum HP +80%; incoming debuff duration −35%; power +30%; size +50%. Immune to stun and launches.",
+      "requirement": ""
+    },
+    {
+      "name": "Lucky",
+      "rarity": "Mythic",
+      "effect": "Adds 0.25x summon luck",
+      "requirement": ""
+    },
+    {
+      "name": "Honoured One",
+      "rarity": "Cosmic",
+      "effect": "Doubles power and max health; one per team",
+      "requirement": ""
+    }
+  ],
+  "evolutions": [
+    {
+      "from": "Ki Warrior",
+      "to": "Awakened Ki Warrior",
+      "materials": "1 Ki Shard"
+    },
+    {
+      "from": "Young Assassin",
+      "to": "Lightning Assassin",
+      "materials": "1 Thunderstruck Coin and 25,000 Gold"
+    },
+    {
+      "from": "Untouchable Sorcerer",
+      "to": "Awakened Sorcerer",
+      "materials": "100 Shattered Earrings and 2,500,000 Gold"
+    }
+  ]
+}

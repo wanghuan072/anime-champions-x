@@ -1,0 +1,38 @@
+{
+  "editorial-policy": [
+    [
+      "Source priority",
+      "We prefer the official Roblox experience, developer announcements and current game footage. Third-party reports retain attribution and are labeled as reports until independently checked."
+    ],
+    [
+      "Verification labels",
+      "Verified means the specific claim has direct supporting evidence. Community reported means we have a published report but have not reproduced it. Unknown means we do not have sufficient evidence."
+    ],
+    [
+      "Testing and rankings",
+      "Performance rankings require matching levels, traits, investment and enemy conditions, with repeated encounters. Rarity is not a substitute for measured performance."
+    ],
+    [
+      "Corrections and updates",
+      "A correction should identify the page, disputed statement, game version and supporting evidence. Material changes should preserve their review date and source. We do not invent authors or claim tests we did not perform."
+    ]
+  ],
+  "data-sources": [
+    [
+      "Official game",
+      "The Roblox experience at Place 78266264678775 belongs to Universe 10778033190. Its description supports the broad gameplay systems and four named worlds."
+    ],
+    [
+      "Live statistics",
+      "Player and visit counts are requested server-side from the Roblox Games API, with a five-minute cache. The homepage shows these counts when Roblox returns them."
+    ],
+    [
+      "Community research",
+      "The champion roster, banners, traits, items and combat references use the Game.Guide version 50 snapshot. Earlier champion previews reference animechampionsx.wiki, and progression guides also draw on BloxWaypoint. Code rewards and reported status are sourced separately on each row of the codes page."
+    ],
+    [
+      "Known gaps",
+      "Portrait rights, full champion stats, recipes, trait rates and controlled performance samples remain incomplete. The database uses Unknown or omits unsupported values."
+    ]
+  ]
+}

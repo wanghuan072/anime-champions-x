@@ -1,0 +1,67 @@
+.tierBoard .tierRow {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  overflow: visible;
+}
+.tierBoard .tierLabel {
+  border: 0;
+  border-radius: 7px 0 0 7px;
+  font-size: 1.6rem;
+  color: #171122;
+  background: #c88cff;
+  padding: 0;
+}
+.tierBoard .tier1 .tierLabel { background: #fbb091; }
+.tierBoard .tier2 .tierLabel { background: #f9d689; }
+.tierBoard .tier3 .tierLabel { background: #a1dfac; }
+.tierBoard .tier4 .tierLabel { background: #94c9f5; }
+.tierBoard .tierDrop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  gap: 8px;
+  min-height: 80px;
+  padding: 10px;
+  background: #171427;
+  border-radius: 8px;
+}
+.tierBoard .tierDrop[data-active="true"] { outline: 2px solid #c88cff; background: #2c2043; }
+.tierPortrait {
+  position: relative;
+  padding: 0;
+  flex: 0 0 58px;
+  width: 58px;
+  height: 58px;
+  border-radius: 8px;
+  border: 1px solid #67537e;
+  background: #26203b;
+  box-shadow: none;
+  cursor: grab;
+}
+.tierPortrait[aria-pressed="true"] { outline: 2px solid #d4a0ff; outline-offset: 2px; }
+.tierPortrait .entityImage { width: 100%; height: 100%; margin: 0; pointer-events: none; }
+.tierPortrait > small { display: block; font-size: .62rem; }
+.tierTooltip {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 5px);
+  left: 0;
+  z-index: 3;
+  width: max-content;
+  max-width: 130px;
+  padding: 5px 7px;
+  border-radius: 5px;
+  background: #100d19;
+  color: #fff;
+  font-size: .7rem;
+  pointer-events: none;
+}
+.tierPortrait:hover .tierTooltip, .tierPortrait:focus-visible .tierTooltip { display: block; }
+.tierEmpty { color: #c3b7d2; font-size: .85rem; }
+.tierPoolHeading, .tierActions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 16px 0; }
+.tierPoolHeading h2 { margin: 0 auto 0 0; }
+@media (max-width: 768px) {
+  .tierBoard .tierRow { grid-template-columns: 48px minmax(0, 1fr); }
+  .tierPortrait { flex-basis: 48px; width: 48px; height: 48px; }
+}

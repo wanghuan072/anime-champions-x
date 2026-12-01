@@ -1,0 +1,83 @@
+
+/* Reference composition: 60px navigation, 320px hero, 72px stats, 150px shortcuts. */
+body{font-family:Geist,system-ui,sans-serif;background:#070914;background-image:radial-gradient(ellipse at 2% 68%,#49318c40,transparent 35%),radial-gradient(ellipse at 90% 40%,#21134b30,transparent 40%);line-height:1.35}header{background:linear-gradient(180deg,#080811,#080713);border-bottom:1px solid #7452a9;box-shadow:0 1px 16px #8c3be333}.header{min-height:60px;gap:clamp(16px,2vw,30px)}.brand{position:relative;font-family:var(--display-font);font-weight:900;font-style:italic;font-size:23px;padding-right:42px;text-shadow:0 0 12px #dd91ff70;letter-spacing:-.5px}.brand img{position:absolute;right:0;top:50%;width:40px;height:40px;transform:translateY(-50%);object-fit:contain;filter:drop-shadow(0 0 6px #b549fa)}.desktop a{padding:18px clamp(5px,.65vw,10px);font-size:clamp(13px,1.1vw,16px)}.desktop a[aria-current]{border-radius:0 0 10px 10px;border-bottom:2px solid #e5b1ff;box-shadow:0 6px 9px -6px #d685ff}.search{width:clamp(175px,17vw,245px)}.search input{font-size:14px;border:1px solid #9463ff;background:#18162d;padding:10px 17px}.hero{min-height:320px;background-color:#10102a;background:linear-gradient(90deg,#090a19 5%,#10102a 29%,#12102bd9 44%,#160d3422 66%,#130e2d33),url('/images/home/roblox-3.webp') right 55% / 66% auto no-repeat #10102a;margin-bottom:0}.hero:after{box-shadow:inset 0 -15px 25px #0c0b2055}.hero .content{padding:39px 30px 44px;max-width:730px}.hero h1{font-size:55px;font-weight:900;font-style:italic;letter-spacing:-1.5px;color:#f7edff;text-shadow:0 0 17px #b974fb80;margin-bottom:5px;white-space:nowrap}.hero em{font-size:70px;line-height:.8;color:#dea1ff;text-shadow:0 0 6px #e49bff,0 0 22px #a631ff}.hero h2{font-weight:800;font-size:25px;margin:8px 0 12px;white-space:nowrap}.hero p{font-size:17px;line-height:1.4;color:#f0e8ff;margin-bottom:0}.actions{margin-top:22px;gap:20px}.button{display:inline-flex;align-items:center;justify-content:center;gap:15px;border-radius:16px;font-size:20px;line-height:1;padding:13px 28px;background:linear-gradient(#cb8aff 0%,#921fff 28%,#7506ed 75%,#a338ff);border:1px solid #e9baff;box-shadow:inset 0 1px 6px #fff8,0 0 15px #a637ff99;font-weight:700;min-width:180px}.secondary{background:linear-gradient(#161526,#0c0c1a);box-shadow:inset 0 0 3px #ffffff20;border-color:#eee2ff}.robloxMark{display:block;width:24px;height:24px;background:#fff;transform:rotate(14deg);position:relative}.robloxMark:after{content:'';position:absolute;inset:8px;background:#8f28ef}.stats{margin-top:0;padding:13px 4px;min-height:72px;background:linear-gradient(100deg,#19132ee8,#141329f5);box-shadow:inset 0 0 22px #7835cb26,0 0 20px #0e0b25;border-color:#8153cc}.stats strong{font-size:24px;font-weight:700}.stats small{font-size:14px;color:#f0e5ff}.stats i{display:flex;color:#e39aff;filter:drop-shadow(0 0 5px #d460ff)}.stats>div:nth-child(2) i{color:#b4a3ff}.stats>div:last-child i{color:#ff7ca4}.caption{font-size:10px;line-height:1.2;margin:5px 0 0}.quick{gap:14px}.quickCard{height:150px;min-height:150px;padding:61px clamp(12px,1.55vw,22px) 12px;background:linear-gradient(0deg,#151126 0%,#151126b8 42%,#11112722 100%),url('/images/home/hero-art.png') 73% 30%/auto 240px;box-shadow:inset 0 0 20px color-mix(in srgb,var(--tone) 20%,transparent)}.quickCard:before{opacity:.26;mix-blend-mode:color}.quickCard h2{font-size:clamp(20px,1.68vw,24px);margin:0 0 9px;font-weight:700;position:relative}.quickCard>span{display:flex;margin-right:12px;filter:drop-shadow(0 0 5px var(--tone));color:#fff}.quickCard p{font-size:15px;line-height:1.2;color:#fff;margin:0 0 0 4px}.tone1{background-position:85% 28%}.tone2{background-position:62% 28%}.tone3{background-position:99% 28%}.tone4{background-position:70% 45%}.core{grid-template-columns:29fr 40fr 29fr;gap:19px}.panel{background:linear-gradient(135deg,#19162cef,#111322f5);border:1px solid #7550b5;box-shadow:inset 0 0 18px #5b2c8314;border-radius:14px;padding:12px 14px}.core>.panel{min-height:239px}.panel h2{display:flex;align-items:center;gap:10px;font-size:clamp(18px,1.46vw,21px);padding-bottom:11px;margin-bottom:9px;border-bottom-color:#7641b6}.panel h2>svg{color:#e6a5ff;filter:drop-shadow(0 0 4px #be58e7);flex-shrink:0}.panel h2>a{margin-left:auto;font-size:12px;white-space:nowrap;padding:0}.code{padding:12px 13px;position:relative;border-color:#534082;background:linear-gradient(110deg,#25203f,#16172a)}.code h3{font-size:19px;margin:8px 0 3px}.code p{font-size:13px}.muted{font-size:12px;line-height:1.35}.badge{background:linear-gradient(#fd57bc,#b90865);font-weight:700;letter-spacing:0;border:1px solid #f89dd7;font-size:11px;padding:2px 10px}.featuredUnits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.portraitCard{border:1px solid #a26ddc;border-radius:14px;overflow:hidden;background:linear-gradient(#3f2363,#151122);text-align:center;position:relative;padding-bottom:9px}.portraitArt{height:115px;background:url('/images/home/hero-art.png') 48% 15%/auto 235px}.portrait1 .portraitArt{background-position:77% 9%}.portrait2 .portraitArt{background-position:92% 12%;filter:hue-rotate(25deg)}.portrait3 .portraitArt{background-position:99% 8%;filter:hue-rotate(310deg)}.portraitCard h3{font-size:clamp(15px,1.2vw,17px);line-height:1.05;margin:4px 2px 6px;min-height:34px}.portraitCard>span{font-size:12px;padding:1px 10px;border:1px solid #d77aeb;border-radius:10px;color:#f2d7ff;background:#72289177;box-shadow:0 0 10px #b245de55}.portraitCard:not(:first-child)>span{background:#892e4677;border-color:#df5f81}.artNote{font-size:10px;color:#ab98ba;margin:6px 0 0}.note{padding:8px 0;gap:11px}.noteThumb{width:70px;height:41px;flex-shrink:0;border:1px solid #ab79e4;border-radius:10px;background:url('/images/home/hero-art.png') 55% 20%/auto 130px}.thumb1{background-position:76% 15%}.thumb2{background-position:99% 18%}.note h3{font-size:15px;margin-bottom:3px}.note small{font-size:12px;color:#e2d8ef}.banner{padding:14px 30px;min-height:96px;gap:20px;background:linear-gradient(90deg,#1a102b44,#1b0f3180),url('/images/home/roblox-3.webp') center 68%/cover;box-shadow:inset 0 0 25px #6533a755;border-radius:28px}.banner h2{font-weight:900;font-style:italic;font-size:34px;color:#eab9ff}.banner p{font-size:15px;color:white}.bannerIcon{color:#f8e4ff;filter:drop-shadow(0 0 6px #d17bff)}.gem{font-size:65px;text-shadow:0 0 8px #fff,0 0 18px #ad29ff;transform:rotate(-15deg)}section{margin-bottom:20px}.inner{background:linear-gradient(#0c0a1dc9,#090b16 310px),url('/images/home/roblox-3.webp') center 63%/cover no-repeat}.inner h1{font-weight:900;font-style:italic;color:#f3dfff;text-shadow:0 0 20px #a75af144}.world,.unitCard{background-image:linear-gradient(#1a142be8,#101122f5),url('/images/home/roblox-3.webp');background-size:cover}.quickCard:hover,.portraitCard:hover{filter:brightness(1.15);transform:translateY(-2px)}
+@media(max-width:1024px){.hero h1{font-size:48px}.hero h2{font-size:21px}.hero .content{padding-left:5px}.header .brand{font-size:18px}.header{gap:12px}.desktop a{font-size:12px;padding:18px 5px}.search{width:175px}.quickCard{height:145px}.core{grid-template-columns:1fr 1fr}.core>.panel:last-child{grid-column:1/-1}.portraitArt{height:120px}.banner h2{font-size:30px}}
+@media(max-width:768px){.header{padding-top:15px;padding-bottom:13px;gap:15px}.header .brand{font-size:20px}.search{width:100%}.hero{min-height:365px;background-position:center,right center;background-size:cover,auto 100%}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0a091bed,#0a091b88 70%,#0a091b22)}.hero .content{padding:35px 0}.hero h1{font-size:36px;white-space:normal;letter-spacing:-1px}.hero em{font-size:47px}.hero h2{white-space:normal;font-size:21px;max-width:370px}.hero p{font-size:15px;max-width:360px}.button{font-size:16px;min-width:0;padding:12px 17px;gap:10px}.actions{gap:12px}.stats{padding:16px 5px}.stats strong{font-size:21px}.stats small{font-size:12px}.quickCard{padding-top:60px;height:150px}.quickCard p{font-size:14px}.core{grid-template-columns:1fr}.core>.panel:last-child{grid-column:auto}.featuredUnits{gap:8px}.portraitArt{height:120px}.portraitCard h3{font-size:16px}.banner{border-radius:18px;padding:22px}.bannerIcon{display:none}.banner h2{font-size:29px}.banner p{font-size:14px}.inner{background-size:auto 340px}}
+
+/* Distinct official Roblox promotional scenes support the homepage navigation. */
+.quickCard {
+  background-image: linear-gradient(0deg,#121022 4%,#16102cbb 48%,#100e2322),var(--scene);
+  background-size: cover;
+  background-position: center;
+}
+.tone0,.thumb1 { --scene:url('/images/home/roblox-3.webp'); }
+.tone1,.tone5,.thumb0 { --scene:url('/images/home/roblox-0.webp'); }
+.tone2,.thumb2 { --scene:url('/images/home/roblox-2.webp'); }
+.tone3,.tone4 { --scene:url('/images/home/roblox-1.webp'); }
+.note .noteThumb { background:var(--scene) center/cover; }
+.portraitCard .portraitArt {
+  display:grid;
+  place-items:center;
+  color:#eed1ff;
+  font-size:46px;
+  filter:none;
+  background:radial-gradient(ellipse at center,#a257d388,#191227 72%);
+  text-shadow:0 0 21px #d993ff;
+}
+.portrait0 .portraitArt { background:radial-gradient(ellipse at center,#bb6c3388,#241423 72%); }
+.portrait2 .portraitArt { background:radial-gradient(ellipse at center,#4269ad99,#111929 72%); }
+.portrait3 .portraitArt { background:radial-gradient(ellipse at center,#aa477099,#231222 72%); }
+
+.hero {
+  background: linear-gradient(90deg,#090a1955,transparent 60%),
+    url('/images/home/hero-arena.webp') center 43% / cover no-repeat #0a0a20;
+}
+.hero:after { box-shadow: inset 0 -20px 24px -12px #090b16; }
+@media (max-width: 768px) {
+  .hero {
+    background-position: center, 80% 28%;
+    background-size: cover, auto 250px;
+    background-position: center, 80% top;
+    min-height: 0;
+    padding-top: 190px;
+  }
+  .hero:before {
+    background: linear-gradient(0deg,#0a0a20 45%,#0a0a2000 80%);
+  }
+  .hero .content { padding: 18px 0 25px; }
+}
+
+/* The reference uses an athletic italic treatment for the title and wordmark. */
+@font-face {
+  font-family: 'ACX Display';
+  src: url('/fonts/barlow-extrabold-italic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+.hero h1, .hero h1 em, .header .brand {
+  font-family: 'ACX Display', system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 800;
+}
+.hero h1 {
+  letter-spacing: -.035em;
+  text-shadow: 0 2px 0 #a95cce, 0 0 18px #ac62eb75;
+}
+.hero h1 em {
+  font-size: 1.28em;
+  color: #f0b8ff;
+  text-shadow: 0 2px 0 #8e24ce, 0 0 16px #b73bff;
+}
+.header .brand {
+  display: inline-block;
+  text-align: right;
+  line-height: .85;
+  letter-spacing: -.045em;
+  padding-right: 43px;
+  transform: skewX(-4deg);
+}
+@media (max-width: 1024px) {
+  .header .brand { padding-right: 36px; }
+  .header .brand img { width: 35px; height: 35px; }
+}

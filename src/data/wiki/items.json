@@ -1,0 +1,48 @@
+{
+  "source": "https://www.game.guide/anime-champions-x/items",
+  "version": 50,
+  "groups": {
+    "Currencies": {
+      "Gold": "Spend on upgrades and purchases, including certain evolutions.",
+      "Gems": "Spend on summons and other purchases.",
+      "Defense Crystals": "Earn by clearing waves in Defense Mode.",
+      "Trait Tokens": "Spend one per standard reroll at the Trait Machine.",
+      "Voucher": "Exchange eligible amounts for game passes.",
+      "Comet Shard": "Pre-launch invasion currency for the Shard Merchant. Current availability is unconfirmed."
+    },
+    "Fruit": {
+      "Alien Fruit": "Fruit associated with Blue Planet.",
+      "Tide Fruit": "Fruit associated with Pirate Town.",
+      "Elemental Fruit": "Fruit associated with the Land of Ninjas.",
+      "Cursed Fruit": "Fruit associated with Curse City.",
+      "Cosmic Fruit": "The reference lists this fruit without identifying a world source."
+    },
+    "Boosters": {
+      "Luck Booster": "1.5x summon luck for Legendary and higher rarities.",
+      "Super Luck Booster": "3x summon luck for Legendary and higher rarities.",
+      "Ultra Luck Booster": "10x summon luck for Legendary and higher rarities.",
+      "Gold Booster": "Increases Gold earned from defeated enemies.",
+      "XP Booster": "Increases champion XP from kills.",
+      "Damage Booster": "Increases champion damage."
+    },
+    "Evolution": {
+      "Ki Shard": "Blue Planet alien drop used to evolve Ki Warrior.",
+      "Thunderstruck Coin": "Material for evolving Young Assassin into Lightning Assassin.",
+      "Shattered Earring": "Curse City Spirit User drop used in the Awakened Sorcerer recipe."
+    },
+    "Raid supplies": {
+      "Raid Key": "Used to unlock a chest after clearing a raid.",
+      "Raid Medals": "Raid chest currency accepted by the Raid Merchant."
+    },
+    "Quest items": {
+      "Map Piece": "Return the fragments to the Pirate Town Treasure Hunter.",
+      "Battle Plans": "Bring plans from the lightning clan hideout to the Lightning Master.",
+      "Old Pact": "Quest document associated with the sand clan.",
+      "Binding Seal": "Gather four for the Sorcerer in Curse City.",
+      "Bud Tear": "Collect ten from Weeping Buds for the Cursed Boy.",
+      "Cursed Doubloon": "Collect eight for the Treasure Hunter.",
+      "Stolen Medicine": "Recover the medicine for the Water Master.",
+      "Stockade Keys": "Obtain the keys from the Lieutenant to access the marines' stockade."
+    }
+  }
+}
