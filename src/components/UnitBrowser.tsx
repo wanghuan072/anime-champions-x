@@ -2,21 +2,35 @@
 
 import { useState } from 'react';
 import EntityImage from './EntityImage';
+import { base } from '@/config/site';
 import { units } from '@/lib/data/units';
 import { acquisition, rarityScale } from '@/lib/data/champion-details';
 
 const rarities = [...Object.keys(rarityScale), 'Unknown'];
+const alphabeticalUnits = [...units].sort((a, b) => a.name.localeCompare(b.name));
+const rosterJsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: rarities.flatMap(group => alphabeticalUnits.filter(unit => unit.rarity === group))
+    .map(({ name, slug }, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name,
+      url: new URL('/champions/' + slug, base).href,
+    })),
+}).replace(/</g, '\\u003c');
 
 export default function UnitBrowser() {
   const [query, setQuery] = useState('');
   const [rarity, setRarity] = useState('');
   const [role, setRole] = useState('');
-  const list = units.filter(unit =>
+  const list = alphabeticalUnits.filter(unit =>
     (!rarity || unit.rarity === rarity) && (!role || unit.role === role) &&
     [unit.name, unit.role, unit.element, unit.passive].some(value => value?.toLowerCase().includes(query.trim().toLowerCase()))
-  ).sort((a,b) => a.name.localeCompare(b.name));
+  );
 
   return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: rosterJsonLd }}/>
     <div className="filters rosterFilters">
       <input aria-label="Search champions" placeholder="Search name, class, element or passive" value={query} onChange={event=>setQuery(event.target.value)}/>
       <select aria-label="Rarity" value={rarity} onChange={event=>setRarity(event.target.value)}>

@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { Fragment } from 'react';
 import CopyCode from '@/components/CopyCode';
 import { gameUrl } from '@/config/site';
 import reports from '@/data/codes/reports.json';
@@ -25,6 +26,47 @@ const sources: Record<string, string> = {
 const current = reports.filter(report => report.status !== 'expired');
 const expired = reports.filter(report => report.status === 'expired');
 const screenshotSource = 'https://robloxden.com/game-codes/anime-champions-x';
+
+const faq: { question: string; answer: (string | { text: string; href: string })[] }[] = [
+  {
+    question: "Why does the game say my code is invalid?",
+    answer: ["Copy the code again to preserve capitalization and avoid extra spaces. Check that you joined the Anime Champions X experience by daireb. If the exact code still fails, it may have expired since the source was reviewed."],
+  },
+  {
+    question: "What does “Already Redeemed” mean?",
+    answer: ["The account has already claimed that code. Check your Gem balance or inventory for its rewards. Entering a single-use code again will not grant a second reward."],
+  },
+  {
+    question: "Why can’t I find the code box?",
+    answer: ["Finish the opening tutorial, then open Store and scroll all the way to the bottom of the Featured tab."],
+  },
+  {
+    question: "Do Anime Champions Simulator codes work here?",
+    answer: ["No. Anime Champions Simulator and Anime Champions X are separate Roblox experiences, each with its own codes."],
+  },
+  {
+    question: "Where are new codes announced?",
+    answer: [
+      "Check the announcement and update channels in the ",
+      { text: "Anime Champions X Discord", href: "https://discord.com/invite/animechampionsx" },
+      " and follow the ",
+      { text: "patch timeline", href: "/updates" },
+      " for release context.",
+    ],
+  },
+];
+const faqJsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map(({ question, answer }) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: answer.map(part => typeof part === 'string' ? part : part.text).join(''),
+    },
+  })),
+}).replace(/</g, '\\u003c');
 
 function ReviewDate({ date }: { date: string }) {
   return <time dateTime={date}>{dateLabel.format(new Date(date))}</time>;
@@ -98,26 +140,13 @@ export default function CodesPage() {
     <div className={styles.help}>
       <section aria-labelledby="code-faq-title">
         <h2 id="code-faq-title">Frequently asked questions</h2>
-        <details>
-          <summary>Why does the game say my code is invalid?</summary>
-          <p>Copy the code again to preserve capitalization and avoid extra spaces. Check that you joined the Anime Champions X experience by daireb. If the exact code still fails, it may have expired since the source was reviewed.</p>
-        </details>
-        <details>
-          <summary>What does “Already Redeemed” mean?</summary>
-          <p>The account has already claimed that code. Check your Gem balance or inventory for its rewards. Entering a single-use code again will not grant a second reward.</p>
-        </details>
-        <details>
-          <summary>Why can’t I find the code box?</summary>
-          <p>Finish the opening tutorial, then open Store and scroll all the way to the bottom of the Featured tab.</p>
-        </details>
-        <details>
-          <summary>Do Anime Champions Simulator codes work here?</summary>
-          <p>No. Anime Champions Simulator and Anime Champions X are separate Roblox experiences, each with its own codes.</p>
-        </details>
-        <details>
-          <summary>Where are new codes announced?</summary>
-          <p>Check the announcement and update channels in the <a href="https://discord.com/invite/animechampionsx">Anime Champions X Discord</a> and follow the <a href="/updates">patch timeline</a> for release context.</p>
-        </details>
+        {faq.map(({ question, answer }) => <details key={question}>
+          <summary>{question}</summary>
+          <p>{answer.map(part => typeof part === 'string'
+            ? <Fragment key={part}>{part}</Fragment>
+            : <a key={part.href} href={part.href}>{part.text}</a>)}</p>
+        </details>)}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqJsonLd }}/>
       </section>
       <aside className={styles.next} aria-labelledby="code-links-title">
         <h2 id="code-links-title">After you redeem</h2>
